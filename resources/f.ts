@@ -574,6 +574,14 @@ export const resources: Resource[] = [
         url: 'https://freeter.io/',
     },
     {
+        name: 'FreeTextUtils',
+        description:
+            'Free, private, browser-based toolkit with 31 text tools including word counter, case converter, regex, URL slug generator, password generator, and character limit checker. All processing runs client-side with no signup or data collection.',
+        categories: ['Tooling', 'Writing'],
+        url: 'https://freetextutils.com/',
+        keywords: ['text tools', 'word counter', 'case converter', 'regex', 'base64', 'slug generator'],
+    },
+    {
         name: 'FreshRemote.Work',
         description: 'All fresh remote work and work from home opportunities with salaries in one place 🚀',
         categories: ['Job', 'Remote'],
